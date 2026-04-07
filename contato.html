@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Cinemania</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+    <header>
+    <div class="header-container">
+        <h1>Explore o Mundo do <span class="destaque">Cinemania</span></h1>
+        
+        <div class="header-right">
+            <div class="search-box">
+                <input type="text" placeholder="Pesquisar...">
+                
+            </div>
+            
+            <button class="hamburger" id="menuBtn">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<nav id="navMenu">
+    <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="Match.html">Match</a></li>
+        <li><a href="Lançamentos.html">Lançamentos</a></li>
+        <li><a href="Recomendações.html">Recomendações</a></li>
+        <li><a href="contato.html">Contato</a></li>
+    </ul>
+</nav>
+
+    <main class="main-centralizado">
+        <section class="acessibilidade-tools">
+            <button id="btnVoz" class="btn-acessivel">🔈 Ouvir Texto em Voz Alta</button>
+        </section>
+
+        <section class="form-container">
+            <header class="form-header">
+                <h2>Fale <span class="destaque">Conosco</span></h2>
+                <p>Envie sua sugestão de filme ou crítica para o nosso blog.</p>
+            </header>
+
+            <form id="formContato" onsubmit="return validarFormulario(event)">
+                <div class="grupo-input">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="email">E-mail de Contato</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto">
+                        <option value="sugestao">Sugestão de Filme</option>
+                        <option value="critica">Crítica ou Elogio</option>
+                        <option value="parceria">Parcerias</option>
+                    </select>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="mensagem">Sua Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Explore o Mundo do Cinemania</p>
+        <p>Contato: daniel.maciel@email.com</p>
+    </footer>
+
+    <script src="script/menu-responsivo.js"></script>
+    <script src="script/valida-formulario.js"></script>
+</body>
+</html>

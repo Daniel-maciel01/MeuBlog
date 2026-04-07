@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recomendações - Cinemania</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/Recomendações.css">
+</head>
+<body>
+    <header>
+    <div class="header-container">
+        <h1>Explore o Mundo do <span class="destaque">Cinemania</span></h1>
+        
+        <div class="header-right">
+            <div class="search-box">
+                <input type="text" placeholder="Pesquisar...">
+                
+            </div>
+            
+            <button class="hamburger" id="menuBtn">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<nav id="navMenu">
+    <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="match.html">Match</a></li>
+        <li><a href="Lançamentos.html">Lançamentos</a></li>
+        <li><a href="Recomendações.html">Recomendações</a></li>
+        <li><a href="contato.html">Contato</a></li>
+    </ul>
+</nav>
+
+    <main class="container-rec">
+        <header class="rec-intro">
+            <h2 class="titulo-sessao">Nossa <span class="destaque">Seleção</span></h2>
+            <p>Filmes avaliados e recomendados pela nossa equipe.</p>
+        </header>
+
+        <section class="grid-recomendacoes">
+            
+            <article class="card-detalhado">
+                <div class="imagem-box">
+                    <img src="imagens/batman2.jpg" alt="Filme Batman">
+                    <div class="selo-recomendado">RECOMENDADO</div>
+                    <div class="nota-overlay">
+                        <span class="estrelas">★★★★★</span>
+                        <span class="valor-nota">9.5</span>
+                    </div>
+                </div>
+                <div class="texto-box">
+                    <span class="categoria">Ação / Drama</span>
+                    <h3>The Batman: O Impacto em Gotham</h3>
+                    <p>O cinema mistura som, imagem e emoção de um jeito único. Esta versão traz um herói mais humano, focado na investigação e em um clima noir que marcou a última década.</p>
+                    <div class="card-footer">
+                        <button class="btn-detalhes">Ler Análise</button>
+                        <span class="tempo-leitura">8 min de leitura</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card-detalhado">
+                <div class="imagem-box">
+                    <img src="imagens/avengers-infinity-war-official-poster-2018-4o.webp" alt="Vingadores Ultimato">
+                    <div class="selo-recomendado">RECOMENDADO</div>
+                    <div class="nota-overlay">
+                        <span class="estrelas">★★★★★</span>
+                        <span class="valor-nota">9.8</span>
+                    </div>
+                </div>
+                <div class="texto-box">
+                    <span class="categoria">Épico / Heróis</span>
+                    <h3>Vingadores: O Fim de uma Era</h3>
+                    <p>Um encerramento magistral para 10 anos de histórias. Ultimato não é apenas um filme, é um evento cultural que define o gênero de super-heróis.</p>
+                    <div class="card-footer">
+                        <button class="btn-detalhes">Ler Análise</button>
+                        <span class="tempo-leitura">10 min de leitura</span>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Explore o Mundo do Cinemania | Desenvolvido por Daniel Maciel</p>
+    </footer>
+
+    <script src="script/menu-responsivo.js"></script>
+</body>
+</html>

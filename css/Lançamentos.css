@@ -1,0 +1,141 @@
+
+.cinema-dark {
+    background-color: #0d0d0d; 
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+.main-content {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.page-intro {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.title-xl {
+    font-size: 3.2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+}
+
+.destaque { color: #e50914; }
+
+.subtitle {
+    color: #888;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+
+.movies-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+
+.movie-card-premium {
+    background-color: #161616;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #252525;
+    transition: transform 0.4s ease, border-color 0.4s ease;
+}
+
+.movie-card-premium:hover {
+    transform: translateY(-12px);
+    border-color: #e50914;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+
+.poster-container {
+    position: relative;
+    height: 480px;
+}
+
+.poster-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge-release {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #e50914;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 0.8rem;
+    box-shadow: 0 4px 12px rgba(229, 9, 20, 0.4);
+}
+
+
+.movie-info {
+    padding: 30px;
+}
+
+.movie-genre {
+    color: #e50914;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.movie-info h3 {
+    font-size: 1.8rem;
+    margin: 12px 0;
+}
+
+.movie-description {
+    color: #aaa;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.movie-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 30px;
+    border-top: 1px solid #252525;
+    padding-top: 15px;
+}
+
+
+.btn-action {
+    width: 100%;
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.btn-action:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+
+.site-footer {
+    padding: 60px 20px;
+    text-align: center;
+    color: #555;
+    font-size: 0.85rem;
+}

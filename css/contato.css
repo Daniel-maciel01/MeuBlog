@@ -1,0 +1,102 @@
+
+.main-centralizado {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+.acessibilidade-tools {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.btn-acessivel {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.btn-acessivel:hover {
+    background: var(--vermelho);
+}
+
+
+.form-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-header h2 {
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+
+.grupo-input {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-input label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.grupo-input input, 
+.grupo-input textarea, 
+.grupo-input select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.grupo-input input:focus, 
+.grupo-input textarea:focus {
+    border-color: var(--vermelho);
+    outline: none;
+}
+
+
+.btn-enviar {
+    width: 100%;
+    background-color: var(--preto);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-enviar:hover {
+    background-color: var(--vermelho);
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 600px) {
+    .form-container {
+        padding: 20px;
+    }
+}
